@@ -99,7 +99,7 @@ class Game:
     
             
         
-screen = pygame.display.set_mode((2*OFFSET+cell_size*number_of_cells,2*OFFSET+ cell_size*number_of_cells))
+screen = pygame.display.set_mode((5*OFFSET+cell_size*number_of_cells,2*OFFSET+ cell_size*number_of_cells))
 
 pygame.display.set_caption("Retro Snake")
 
